@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Logo Neon</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        background: black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    svg {
+        width: 150px;
+        height: 150px;
+    }
+
+    .neon {
+        fill: none;
+        stroke: #00ffff;
+        stroke-width: 6;
+        stroke-linecap: round;
+        stroke-dasharray: 400;
+        stroke-dashoffset: 400;
+        animation: draw 2.5s ease forwards;
+        filter: drop-shadow(0 0 8px #00ffff)
+                drop-shadow(0 0 16px #00ffff);
+    }
+
+    @keyframes draw {
+        to {
+            stroke-dashoffset: 0;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<svg viewBox="0 0 100 100">
+    <rect x="10" y="10" width="80" height="80" class="neon"/>
+</svg>
+
+</body>
+</html>
